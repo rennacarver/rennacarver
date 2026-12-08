@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://www.projectcarver.com"><img src="https://img.shields.io/badge/projectcarver.com-66b2b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="projectcarver.com" /></a>
-  <a href="https://www.projectcarver.com/portfolio"><img src="https://img.shields.io/badge/Portfolio-2f6f8f?style=for-the-badge&logo=bookstack&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.switxhlabs.com/renna/"><img src="https://img.shields.io/badge/Portfolio-2f6f8f?style=for-the-badge&logo=bookstack&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.switxhlabs.com"><img src="https://img.shields.io/badge/switxhlabs-1f2937?style=for-the-badge&logo=rocket&logoColor=white" alt="switxhlabs" /></a>
 </p>
 
@@ -11,7 +11,7 @@
 - 🚧 Building **[switxhlabs](https://www.switxhlabs.com)**, a product studio at the intersection of entertainment and education
 - 🌱 Currently learning **Next.js, TypeScript, Pixi.js, Zustand**
 - 📝 I regularly write articles on [projectcarver.com](https://www.projectcarver.com)
-- 👨‍💻 All of my projects are at [projectcarver.com/portfolio](https://www.projectcarver.com/portfolio)
+- 👨‍💻 All of my projects are at [switxhlabs.com/renna](https://www.switxhlabs.com/renna/)
 
 ### Tech I work with
 
