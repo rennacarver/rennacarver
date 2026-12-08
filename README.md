@@ -1,9 +1,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:66b2b2,100:2f6f8f&height=200&section=header&text=Hi%2C%20I%27m%20Renna&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Fullstack%20developer%20from%20Los%20Angeles&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Hi, I'm Renna — Fullstack developer from Los Angeles" />
 
 <p align="center">
-  <a href="https://www.projectcarver.com"><img src="https://img.shields.io/badge/projectcarver.com-66b2b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="projectcarver.com" /></a>
-  <a href="https://www.switxhlabs.com/renna/"><img src="https://img.shields.io/badge/Portfolio-2f6f8f?style=for-the-badge&logo=bookstack&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.switxhlabs.com"><img src="https://img.shields.io/badge/switxhlabs-1f2937?style=for-the-badge&logo=rocket&logoColor=white" alt="switxhlabs" /></a>
+  <a href="https://www.projectcarver.com"><img src="badges/projectcarver.svg" alt="projectcarver.com" /></a>
+  <a href="https://www.switxhlabs.com/renna/"><img src="badges/portfolio.svg" alt="Portfolio" /></a>
+  <a href="https://www.switxhlabs.com"><img src="badges/switxhlabs.svg" alt="switxhlabs" /></a>
 </p>
 
 ### About me
