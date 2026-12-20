@@ -31,8 +31,6 @@
       <p>A next-generation digital notebook and whiteboard for remote learning, where animation lives alongside text and drawings, with built-in AI and real-time collaboration.</p>
       <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" alt="Vite" />
       <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Pixi.js-E91E63" alt="Pixi.js" />
-      <img src="https://img.shields.io/badge/Zustand-443E38" alt="Zustand" />
       <img src="https://img.shields.io/badge/IndexedDB-4479A1" alt="IndexedDB" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind" />
